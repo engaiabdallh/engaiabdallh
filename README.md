@@ -15,7 +15,7 @@
 
 ## About me
 
-I'm a third-year Artificial Intelligence student at Menoufia University (Machine Intelligence, graduating June 2027). I build end-to-end AI and data systems: RAG applications, multi-agent workflows, fine-tuned LLMs, and the data pipelines that feed them.
+Final-year Artificial Intelligence student at Menoufia University (Machine Intelligence, graduating June 2027). I build end-to-end AI and data systems: RAG applications, multi-agent workflows, fine-tuned LLMs, and the data pipelines that feed them.
 
 - 🏗️ **Data Engineering:** Data Engineer at DEBI (Digital Egypt Builders Initiative), building ETL pipelines and optimizing schemas with PySpark and SQL.
 - 🤖 **AI & LLMs:** RAG pipelines, Hugging Face Transformers, LLM fine-tuning, and LangGraph agents with MCP.
