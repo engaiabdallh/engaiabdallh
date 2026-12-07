@@ -40,14 +40,21 @@
 
 </div>
 
-Final-year **Artificial Intelligence** student at **Menoufia University** — Machine Intelligence track, graduating **June 2027**. I build end-to-end AI and data systems: **RAG applications, multi-agent workflows, fine-tuned LLMs**, and the **data pipelines** that feed them.
+**AI Engineer and Data Engineer** with hands-on experience across **Machine Learning, Deep Learning, NLP, Computer Vision, Generative AI**, and **scalable data systems**. Currently a **third-year Artificial Intelligence student** at **Menoufia University**, focused on building production-ready AI applications and modern data pipelines that turn raw data into business value.
 
-I like turning messy data and raw ideas into systems that actually ship: clean pipelines in, reliable intelligence out.
+I design, train, fine-tune, optimize, and deploy end-to-end AI systems with **Python, TensorFlow, PyTorch, scikit-learn, Hugging Face, FastAPI**, and modern LLM frameworks — and I build the data layer behind them with **PySpark, Kafka, Spark Streaming, Azure Data Factory, Databricks, Synapse Analytics, Hadoop**, and **Hive**.
 
-- 🏗️ **Data Engineering** — Data Engineer at **DEBI** (Digital Egypt Builders Initiative), building ETL pipelines and optimizing schemas with **PySpark** and **SQL**.
-- 🤖 **AI & LLMs** — RAG pipelines, Hugging Face Transformers, LLM fine-tuning, and LangGraph agents with **MCP**.
-- ☁️ **Cloud** — **Azure** (Data Factory, Databricks, Synapse) and **Google Cloud**.
-- 🎯 **Open to** — AI, machine learning, and data engineering internships and collaborations. Available full-time from **February 2027**.
+**Core expertise**
+
+- 🔄 **Data pipelines** — ETL/ELT for large-scale processing, plus batch and real-time streaming architectures.
+- 🧠 **LLMs & GenAI** — fine-tuning with **LoRA / PEFT**, RAG with vector databases, and semantic search.
+- 💬 **NLP** — classification, NER, summarization, and question answering.
+- 👁️ **Computer Vision** — CNNs, YOLO, and deep learning architectures.
+- 🚀 **Deployment** — scalable AI services and APIs with **FastAPI**, plus preprocessing, feature engineering, and model evaluation.
+
+Currently a **Data Engineer at DEBI** (Digital Egypt Builders Initiative), building ETL pipelines and optimizing schemas with **PySpark** and **SQL** — and experienced as a **Coding Instructor** who enjoys making complex technical ideas simple.
+
+🎯 **Open to** AI, machine learning, and data engineering internships and collaborations.
 
 ---
 
@@ -76,14 +83,19 @@ I like turning messy data and raw ideas into systems that actually ship: clean p
 
 <img src="https://img.shields.io/badge/PYTORCH-050B14?style=for-the-badge&logo=pytorch&logoColor=00E5FF" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/TENSORFLOW-050B14?style=for-the-badge&logo=tensorflow&logoColor=00E5FF" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/TRANSFORMERS-050B14?style=for-the-badge&logo=huggingface&logoColor=00E5FF" alt="Transformers"/>
 <img src="https://img.shields.io/badge/SCIKIT--LEARN-050B14?style=for-the-badge&logo=scikitlearn&logoColor=00E5FF" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/HUGGING%20FACE-050B14?style=for-the-badge&logo=huggingface&logoColor=00E5FF" alt="Hugging Face"/>
 <img src="https://img.shields.io/badge/LANGCHAIN-050B14?style=for-the-badge&logo=langchain&logoColor=00E5FF" alt="LangChain"/>
 <img src="https://img.shields.io/badge/LANGGRAPH-050B14?style=for-the-badge&logo=langgraph&logoColor=00E5FF" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/MCP-050B14?style=for-the-badge&logoColor=00E5FF" alt="MCP"/>
+<img src="https://img.shields.io/badge/LORA%20%2F%20PEFT-050B14?style=for-the-badge&logoColor=00E5FF" alt="LoRA / PEFT"/>
 <img src="https://img.shields.io/badge/RAG-050B14?style=for-the-badge&logoColor=00E5FF" alt="RAG"/>
+<img src="https://img.shields.io/badge/VECTOR%20DATABASES-050B14?style=for-the-badge&logoColor=00E5FF" alt="Vector Databases"/>
 <img src="https://img.shields.io/badge/FAISS-050B14?style=for-the-badge&logoColor=00E5FF" alt="FAISS"/>
 <img src="https://img.shields.io/badge/OPENCV-050B14?style=for-the-badge&logo=opencv&logoColor=00E5FF" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/CNN-050B14?style=for-the-badge&logoColor=00E5FF" alt="CNN"/>
+<img src="https://img.shields.io/badge/YOLO-050B14?style=for-the-badge&logoColor=00E5FF" alt="YOLO"/>
 <img src="https://img.shields.io/badge/NLTK-050B14?style=for-the-badge&logoColor=00E5FF" alt="NLTK"/>
 <img src="https://img.shields.io/badge/SPACY-050B14?style=for-the-badge&logo=spacy&logoColor=00E5FF" alt="spaCy"/>
 
@@ -93,7 +105,10 @@ I like turning messy data and raw ideas into systems that actually ship: clean p
 
 <img src="https://img.shields.io/badge/APACHE%20SPARK-050B14?style=for-the-badge&logo=apachespark&logoColor=00E5FF" alt="Apache Spark"/>
 <img src="https://img.shields.io/badge/PYSPARK-050B14?style=for-the-badge&logo=apachespark&logoColor=00E5FF" alt="PySpark"/>
+<img src="https://img.shields.io/badge/SPARK%20STREAMING-050B14?style=for-the-badge&logo=apachespark&logoColor=00E5FF" alt="Spark Streaming"/>
 <img src="https://img.shields.io/badge/DATABRICKS-050B14?style=for-the-badge&logo=databricks&logoColor=00E5FF" alt="Databricks"/>
+<img src="https://img.shields.io/badge/AZURE%20DATA%20FACTORY-050B14?style=for-the-badge&logo=microsoftazure&logoColor=00E5FF" alt="Azure Data Factory"/>
+<img src="https://img.shields.io/badge/SYNAPSE%20ANALYTICS-050B14?style=for-the-badge&logo=microsoftazure&logoColor=00E5FF" alt="Synapse Analytics"/>
 <img src="https://img.shields.io/badge/KAFKA-050B14?style=for-the-badge&logo=apachekafka&logoColor=00E5FF" alt="Kafka"/>
 <img src="https://img.shields.io/badge/AIRFLOW-050B14?style=for-the-badge&logo=apacheairflow&logoColor=00E5FF" alt="Airflow"/>
 <img src="https://img.shields.io/badge/HADOOP-050B14?style=for-the-badge&logo=apachehadoop&logoColor=00E5FF" alt="Hadoop"/>
@@ -106,6 +121,7 @@ I like turning messy data and raw ideas into systems that actually ship: clean p
 ### BACKEND, DATABASES & VISUALIZATION
 
 <img src="https://img.shields.io/badge/FASTAPI-050B14?style=for-the-badge&logo=fastapi&logoColor=00E5FF" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/REST%20APIS-050B14?style=for-the-badge&logoColor=00E5FF" alt="REST APIs"/>
 <img src="https://img.shields.io/badge/FLASK-050B14?style=for-the-badge&logo=flask&logoColor=00E5FF" alt="Flask"/>
 <img src="https://img.shields.io/badge/STREAMLIT-050B14?style=for-the-badge&logo=streamlit&logoColor=00E5FF" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/POSTGRESQL-050B14?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="PostgreSQL"/>
@@ -365,15 +381,63 @@ An **Azure Lakehouse** ETL pipeline that turns raw sources into analytics-ready 
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=EXPERIENCE+%26+CREDENTIALS" alt="Experience and credentials"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=EXPERIENCE" alt="Experience"/>
 
 </div>
 
 - **Data Engineer** — **DEBI** (Digital Egypt Builders Initiative): ETL pipelines, schema optimization, Spark, Databricks, Hadoop, and Hive.
-- **AI Model Evaluator** — **Alignerr** (freelance): evaluated AI-generated code fixes for real GitHub issues in open-source Python libraries.
 - **AI & LLMs Intern** — **Tips Handawi**: RAG pipelines and AI apps with Hugging Face, Streamlit, and ngrok.
+- **AI Model Evaluator** — **Alignerr** (freelance): evaluated AI-generated code fixes for real GitHub issues in open-source Python libraries.
+- **Coding Instructor** — taught programming fundamentals and simplified complex technical concepts for learners.
 - **Participant** — Google for Developers, *Build with AI: MASR Edition* (with ITI).
-- **Certifications** — Microsoft Data Engineering (DEBI, 170 h) · AI Agent Fundamentals (Databricks) · HCIA-AI (Huawei) · AI Engineering Bootcamp (124.5 h).
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=CERTIFICATIONS+%26+CREDENTIALS" alt="Certifications and credentials"/>
+
+</div>
+
+**16 credentials · 11 issuers.** Every row links to its verifiable [Accredible credential](https://www.credential.net/profile/abdullahsamir/wallet).
+
+#### TECHNICAL CERTIFICATIONS
+
+| Credential | Issuer | Issued |
+|:-----------|:-------|:-------|
+| [Academy Accreditation — AI Agent Fundamentals](https://www.credential.net/84166657-729f-45ac-b58e-ed553a9830f0) | Databricks Academy | May 2026 |
+| [Academy Accreditation — Databricks Fundamentals](https://www.credential.net/9c69f69e-e099-4c37-a763-d8a483f4adfc) | Databricks Academy | Apr 2026 |
+| [Microsoft Data Engineer Associate](https://www.credential.net/b79a7326-de00-4f7b-95b5-f79afde9f311) | DEBI | Jan 2026 |
+| [Huawei HCIA-AI](https://www.credential.net/6dbee9eb-8dce-4999-b5d2-0911ed181011) | Huawei | Oct 2025 |
+| [AI Engineering Bootcamp](https://www.credential.net/ca6205d7-fe88-4bd8-9b9a-382afe94b160) | Udemy | Sep 2025 |
+| [Advanced Learning Algorithms](https://www.credential.net/d595a142-01b4-4431-b6bd-ca8ec412327c) | Coursera | Apr 2025 |
+| [Supervised Machine Learning: Regression and Classification](https://www.credential.net/0bd42e50-295b-4931-9ac3-af22288172d0) | Coursera | Feb 2025 |
+| [AI & Machine Learning Program](https://www.credential.net/1d6531eb-8d6e-4612-a6ed-6faebe2c9431) | Creativa Innovation Hubs | Dec 2024 |
+
+#### PROGRAMS, INTERNSHIPS & MENTORSHIP
+
+| Credential | Issuer | Issued |
+|:-----------|:-------|:-------|
+| [Business English Track](https://www.credential.net/33e31d9e-68a1-4589-b6fd-2956633d36ea) | DEPI | Jan 2026 |
+| [Freelancing for AI & Machine Learning](https://www.credential.net/9812bdbc-023e-46ad-a325-28fa6594a753) | Creativa Innovation Hubs | Dec 2025 |
+| [NLP Internship](https://www.credential.net/49571c61-3adb-4596-86f6-9a7489e8b95e) | Elevvo Pathways | Sep 2025 |
+| [CIB Certificate](https://www.credential.net/0f95fb6a-f18e-4d20-9ead-783be0637c81) | CIB | Aug 2025 |
+| [Generative AI Internship](https://www.credential.net/a47fe2a6-8ce7-454c-a606-2af96f8edaa5) | Tips Hindawi | Aug 2025 |
+| [500 Mentorship Minutes](https://www.credential.net/f6883784-8f42-4022-95d6-559e03766622) | ADPList | Jun 2026 |
+| [10 AI & Data Engineering Mentorship Sessions](https://www.credential.net/e90511ad-1543-4f60-a7aa-5b5bde99a8ac) | ADPList | May 2026 |
+| [100 Mentorship Minutes](https://www.credential.net/002b6e35-e70b-4907-9f82-b44491b288a0) | ADPList | Feb 2026 |
+
+<div align="center">
+
+<a href="https://www.credential.net/profile/abdullahsamir/wallet">
+<img src="https://img.shields.io/badge/VERIFY_ALL_16_CREDENTIALS-00E5FF?style=for-the-badge&logoColor=050B14" alt="Verify all credentials"/>
+</a>
+
+</div>
 
 ---
 
