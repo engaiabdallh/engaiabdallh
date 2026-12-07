@@ -100,7 +100,7 @@ def card_open(width: int, height: int, pattern_id: str, title: str) -> str:
     .lang {{ fill: {TEXT}; font: 600 12.5px 'Segoe UI', Arial, sans-serif; }}
     .pct {{ fill: {ACCENT_2}; font: 600 12.5px 'Segoe UI', Arial, sans-serif; }}
   </style>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="{BG}" fill-opacity="0.55" stroke="{ACCENT}" stroke-opacity="0.35"/>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="{BG}" fill-opacity="0.92" stroke="{ACCENT}" stroke-opacity="0.35"/>
   <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="url(#{pattern_id})"/>
   <circle cx="27" cy="30" r="4" fill="{ACCENT_2}"/>
   <text x="41" y="36" class="title">{escape(title)}</text>
