@@ -70,12 +70,12 @@ Currently a **Data Engineer at DEBI** (Digital Egypt Builders Initiative), build
 
 ### LANGUAGES
 
-<img src="https://img.shields.io/badge/PYTHON-050B14?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python"/>
-<img src="https://img.shields.io/badge/SQL-050B14?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="SQL"/>
-<img src="https://img.shields.io/badge/C%2B%2B-050B14?style=for-the-badge&logo=cplusplus&logoColor=00E5FF" alt="C++"/>
-<img src="https://img.shields.io/badge/C-050B14?style=for-the-badge&logo=c&logoColor=00E5FF" alt="C"/>
 <img src="https://img.shields.io/badge/JAVA-050B14?style=for-the-badge&logo=openjdk&logoColor=00E5FF" alt="Java"/>
+<img src="https://img.shields.io/badge/C-050B14?style=for-the-badge&logo=c&logoColor=00E5FF" alt="C"/>
+<img src="https://img.shields.io/badge/C%2B%2B-050B14?style=for-the-badge&logo=cplusplus&logoColor=00E5FF" alt="C++"/>
+<img src="https://img.shields.io/badge/PYTHON-050B14?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python"/>
 <img src="https://img.shields.io/badge/JAVASCRIPT-050B14?style=for-the-badge&logo=javascript&logoColor=00E5FF" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/SQL-050B14?style=for-the-badge" alt="SQL"/>
 
 <br><br>
 
