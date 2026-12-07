@@ -317,12 +317,12 @@ An **Azure Lakehouse** ETL pipeline that turns raw sources into analytics-ready 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/git-invader-blue-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/git-invader-blue-light.svg"/>
-  <img alt="My contribution grid turned into a space invaders game" src="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/git-invader-blue-dark.svg" width="900"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/github-snake.svg"/>
+  <img alt="My contribution grid animated as a snake game" src="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/github-snake-dark.svg" width="900"/>
 </picture>
 
-<sub>Every square is a day of commits. The ship clears them column by column — refreshed every 12 hours.</sub>
+<sub>Every square is a day of commits. The snake eats them one by one — refreshed every 12 hours.</sub>
 
 </div>
 
