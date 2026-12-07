@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Abdullah Samir — AI and Data Engineer"/>
+<img src="./assets/header.svg" width="100%" alt="Abdullah Samir Zahran — AI and Data Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=HI%2C+I%27M+ABDULLAH+SAMIR;WELCOME+TO+MY+AI+LAB" alt="Hi, I'm Abdullah Samir"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=HI%2C+I%27M+ABDULLAH+ZAHRAN;WELCOME+TO+MY+AI+LAB" alt="Hi, I'm Abdullah Zahran"/>
 
 <br>
 
@@ -16,7 +16,7 @@
 <a href="https://linkedin.com/in/abdullah-samir1">
 <img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=050B14" alt="LinkedIn"/>
 </a>
-<a href="https://www.kaggle.com/abdulahsamirmahmoud">
+<a href="https://www.kaggle.com/abdullahsamirmahmoud">
 <img src="https://img.shields.io/badge/KAGGLE-00E5FF?style=for-the-badge&logo=kaggle&logoColor=050B14" alt="Kaggle"/>
 </a>
 <a href="https://huggingface.co/abdullahzahran">
@@ -40,7 +40,7 @@
 
 </div>
 
-**AI Engineer and Data Engineer** with hands-on experience across **Machine Learning, Deep Learning, NLP, Computer Vision, Generative AI**, and **scalable data systems**. Currently a **third-year Artificial Intelligence student** at **Menoufia University**, focused on building production-ready AI applications and modern data pipelines that turn raw data into business value.
+**Abdullah Samir Zahran** — **AI Engineer and Data Engineer** with hands-on experience across **Machine Learning, Deep Learning, NLP, Computer Vision, Generative AI**, and **scalable data systems**. Final-year **Artificial Intelligence** student at **Menoufia University** (Machine Intelligence major, **Very Good**), focused on building production-ready AI applications and modern data pipelines that turn raw data into business value.
 
 I design, train, fine-tune, optimize, and deploy end-to-end AI systems with **Python, TensorFlow, PyTorch, scikit-learn, Hugging Face, FastAPI**, and modern LLM frameworks — and I build the data layer behind them with **PySpark, Kafka, Spark Streaming, Azure Data Factory, Databricks, Synapse Analytics, Hadoop**, and **Hive**.
 
@@ -307,7 +307,8 @@ An **Azure Lakehouse** ETL pipeline that turns raw sources into analytics-ready 
 
 <b>More:</b>
 <a href="https://github.com/engaiabdallh/CNN-Plants-Diseases">Plant Disease Analyzer</a> (EfficientNet-B4, 95% on 33 classes) ·
-<a href="https://github.com/engaiabdallh/Customer-Segmentation-and-Recommendation-System">Customer Recommendation</a> ·
+<a href="https://github.com/engaiabdallh/Customer-Segmentation-and-Recommendation-System">Customer Recommendation</a> (AutoEncoder + Streamlit) ·
+<a href="https://github.com/engaiabdallh/Sales-Data-Mart">Sales Data Mart</a> (SSIS star schema) ·
 <a href="https://github.com/engaiabdallh/Azure-Data-Warehouse-for-Bike-Data-Analytics-Public">Bike Share Warehouse</a> ·
 <a href="https://github.com/engaiabdallh/Orion-AI">Orion AI</a> ·
 <a href="https://github.com/engaiabdallh/Custom-GPT">Custom GPT</a>
@@ -385,11 +386,37 @@ An **Azure Lakehouse** ETL pipeline that turns raw sources into analytics-ready 
 
 </div>
 
-- **Data Engineer** — **DEBI** (Digital Egypt Builders Initiative): ETL pipelines, schema optimization, Spark, Databricks, Hadoop, and Hive.
-- **AI & LLMs Intern** — **Tips Handawi**: RAG pipelines and AI apps with Hugging Face, Streamlit, and ngrok.
-- **AI Model Evaluator** — **Alignerr** (freelance): evaluated AI-generated code fixes for real GitHub issues in open-source Python libraries.
+- **Participant — Google for Developers**, *Build with AI: MASR Edition* (with ITI) · `Jul 2026 – Aug 2026`
+  - Completed a hands-on program covering AI, machine learning, Google Cloud (GCP), and real-world applications.
+- **AI Model Evaluator — Alignerr** (freelance, remote) · `Mar 2026 – May 2026`
+  - Compared AI-generated code fixes for real GitHub issues in open-source Python libraries.
+  - Judged each fix on correctness, maintainability, root-cause analysis, and engineering best practices.
+  - Wrote structured feedback against a standard taxonomy to improve LLM performance on agentic coding tasks.
+- **Data Engineer — DEBI** (Digital Egypt Builders Initiative) · `Jun 2025 – Dec 2025`
+  - Built ETL pipelines and optimized database schemas with PySpark and SQL.
+  - Worked with Spark, Databricks, Hadoop, and Hive on big data workloads.
+  - Improved query performance and storage efficiency through schema optimization.
+- **AI & LLMs Intern — Tips Handawi** · `Aug 2025 – Sep 2025`
+  - Built RAG pipelines with Hugging Face Transformers and pretrained models.
+  - Built and deployed AI applications with Streamlit and ngrok.
 - **Coding Instructor** — taught programming fundamentals and simplified complex technical concepts for learners.
-- **Participant** — Google for Developers, *Build with AI: MASR Edition* (with ITI).
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=EDUCATION+%26+LANGUAGES" alt="Education and languages"/>
+
+</div>
+
+**Faculty of Artificial Intelligence — Menoufia University** · `Jun 2023 – Jun 2027`
+
+- **Major:** Machine Intelligence · **Grade:** Very Good
+- **Language skills:** English (Advanced) · Arabic (Native)
 
 ---
 
@@ -411,19 +438,19 @@ An **Azure Lakehouse** ETL pipeline that turns raw sources into analytics-ready 
 |:-----------|:-------|:-------|
 | [Academy Accreditation — AI Agent Fundamentals](https://www.credential.net/84166657-729f-45ac-b58e-ed553a9830f0) | Databricks Academy | May 2026 |
 | [Academy Accreditation — Databricks Fundamentals](https://www.credential.net/9c69f69e-e099-4c37-a763-d8a483f4adfc) | Databricks Academy | Apr 2026 |
-| [Microsoft Data Engineer Associate](https://www.credential.net/b79a7326-de00-4f7b-95b5-f79afde9f311) | DEBI | Jan 2026 |
-| [Huawei HCIA-AI](https://www.credential.net/6dbee9eb-8dce-4999-b5d2-0911ed181011) | Huawei | Oct 2025 |
-| [AI Engineering Bootcamp](https://www.credential.net/ca6205d7-fe88-4bd8-9b9a-382afe94b160) | Udemy | Sep 2025 |
-| [Advanced Learning Algorithms](https://www.credential.net/d595a142-01b4-4431-b6bd-ca8ec412327c) | Coursera | Apr 2025 |
-| [Supervised Machine Learning: Regression and Classification](https://www.credential.net/0bd42e50-295b-4931-9ac3-af22288172d0) | Coursera | Feb 2025 |
-| [AI & Machine Learning Program](https://www.credential.net/1d6531eb-8d6e-4612-a6ed-6faebe2c9431) | Creativa Innovation Hubs | Dec 2024 |
+| [Microsoft Data Engineer Associate (170 h)](https://www.credential.net/b79a7326-de00-4f7b-95b5-f79afde9f311) | DEBI | Jun 2026 |
+| [HCIA-AI Learning Course](https://www.credential.net/6dbee9eb-8dce-4999-b5d2-0911ed181011) | Huawei | Oct 2025 |
+| [AI Engineering Bootcamp (124.5 h)](https://www.credential.net/ca6205d7-fe88-4bd8-9b9a-382afe94b160) | Udemy | Sep 2025 |
+| [Advanced Learning Algorithms (34 h)](https://www.credential.net/d595a142-01b4-4431-b6bd-ca8ec412327c) | Coursera | Apr 2025 |
+| [Supervised Machine Learning: Regression and Classification (33 h)](https://www.credential.net/0bd42e50-295b-4931-9ac3-af22288172d0) | Coursera | Feb 2025 |
+| [AI & Machine Learning Program (35 h)](https://www.credential.net/1d6531eb-8d6e-4612-a6ed-6faebe2c9431) | Creativa Innovation Hubs | Mar 2024 |
 
 #### PROGRAMS, INTERNSHIPS & MENTORSHIP
 
 | Credential | Issuer | Issued |
 |:-----------|:-------|:-------|
 | [Business English Track](https://www.credential.net/33e31d9e-68a1-4589-b6fd-2956633d36ea) | DEPI | Jan 2026 |
-| [Freelancing for AI & Machine Learning](https://www.credential.net/9812bdbc-023e-46ad-a325-28fa6594a753) | Creativa Innovation Hubs | Dec 2025 |
+| [Freelancing for AI & Machine Learning (35 h)](https://www.credential.net/9812bdbc-023e-46ad-a325-28fa6594a753) | Creativa Innovation Hubs | Feb 2024 |
 | [NLP Internship](https://www.credential.net/49571c61-3adb-4596-86f6-9a7489e8b95e) | Elevvo Pathways | Sep 2025 |
 | [CIB Certificate](https://www.credential.net/0f95fb6a-f18e-4d20-9ead-783be0637c81) | CIB | Aug 2025 |
 | [Generative AI Internship](https://www.credential.net/a47fe2a6-8ce7-454c-a606-2af96f8edaa5) | Tips Hindawi | Aug 2025 |
@@ -477,7 +504,7 @@ I'm open to internships and collaborations in **AI**, **machine learning**, and 
 <a href="mailto:abdallhsamir844@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=050B14" alt="Email"/>
 </a>
-<a href="https://www.kaggle.com/abdulahsamirmahmoud">
+<a href="https://www.kaggle.com/abdullahsamirmahmoud">
 <img src="https://img.shields.io/badge/KAGGLE-00E5FF?style=for-the-badge&logo=kaggle&logoColor=050B14" alt="Kaggle"/>
 </a>
 <a href="https://huggingface.co/abdullahzahran">
