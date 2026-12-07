@@ -1,147 +1,30 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/main/assets/banner.svg" alt="Abdullah Samir Zahran - AI and Data Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Abdullah Samir — AI and Data Engineer"/>
 
-<p>
-  <a href="https://linkedin.com/in/abdullah-samir1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/abdulahsamirmahmoud"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="https://huggingface.co/abdullahzahran"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-  <a href="mailto:abdallhsamir844@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=HI%2C+I%27M+ABDULLAH+SAMIR;WELCOME+TO+MY+AI+LAB" alt="Hi, I'm Abdullah Samir"/>
 
-</div>
+<br>
 
----
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2500&pause=800&color=7CFFB2&center=true&vCenter=true&width=900&height=50&lines=AI+%26+DATA+ENGINEER+%40+MENOUFIA+UNIVERSITY;RAG+%7C+LLM+FINE-TUNING+%7C+DATA+PIPELINES;BUILD+%E2%86%92+SHIP+%E2%86%92+SCALE" alt="AI and Data Engineer"/>
 
-## About me
+<br><br>
 
-Final-year Artificial Intelligence student at Menoufia University (Machine Intelligence, graduating June 2027). I build end-to-end AI and data systems: RAG applications, multi-agent workflows, fine-tuned LLMs, and the data pipelines that feed them.
-
-- 🏗️ **Data Engineering:** Data Engineer at DEBI (Digital Egypt Builders Initiative), building ETL pipelines and optimizing schemas with PySpark and SQL.
-- 🤖 **AI & LLMs:** RAG pipelines, Hugging Face Transformers, LLM fine-tuning, and LangGraph agents with MCP.
-- ☁️ **Cloud:** Azure (Data Factory, Databricks, Synapse) and Google Cloud.
-- 🔎 **Currently looking for:** AI, machine learning, and data engineering internships. Available full-time from February 2027.
-
----
-
-## Tech stack
-
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-**AI, Machine Learning & Generative AI**
-
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" />
-  <img src="https://img.shields.io/badge/RAG-6E40C9?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/NLTK-154F5B?style=flat-square" alt="NLTK" />
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
-</p>
-
-**Data Engineering & Big Data**
-
-<p>
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" alt="Hadoop" />
-  <img src="https://img.shields.io/badge/Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black" alt="Hive" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
-
-**Backend, Databases & Visualization**
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
-</p>
-
-**Cloud, DevOps & Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
----
-
-## Featured projects
-
-### 🧭 [Multi-Agent Travel Planning System](https://github.com/engaiabdallh/Multi-Agent-System-using-LangGraph-MCP-Supervisor-Guardrails-HITL)
-**LangGraph · MCP · FastAPI · Docker**
-A multi-agent travel planner with a supervisor agent, input guardrails, and human-in-the-loop plan approval. Includes a FastAPI backend, a web UI, and a custom weather MCP server, containerized with Docker.
-
-### 📄 [AI-Powered PDF Q&A System (RAG)](https://github.com/engaiabdallh/RAG-APP)
-**Mistral Nemo · Sentence Transformers · FAISS · Streamlit**
-An end-to-end RAG pipeline for semantic search and answers over uploaded PDFs, with a Streamlit app for upload and LLM-based responses.
-
-### 🔮 [Churn Prediction Deployment with LLMs](https://github.com/engaiabdallh/-Churn-LLM-Full-Project)
-**Gemma · Hugging Face · FastAPI · Docker · SQL**
-A fine-tuned Gemma model that reaches 87% accuracy (an 18% improvement over the baseline), served through a Dockerized FastAPI service with real-time predictions in under 500 ms.
-
-### 🛡️ [Fraud Detection System](https://github.com/engaiabdallh/BigData_Proj_Fraud_detection)
-**PySpark ML**
-A PySpark ML pipeline on 1M+ transactions with feature engineering and class imbalance handling. Trained models reach up to 0.95 F1 and 0.96 AUC.
-
-### 📡 [Real-time IoT Data Pipeline](https://github.com/engaiabdallh/Real_time_IOT_Data_Pipeline-)
-**Kafka · Spark · SQLite · Streamlit**
-A pipeline that supports both real-time streaming and batch ETL, with analytics, alerts, and interactive dashboards.
-
-### ☁️ [Adventure Works Azure Data Engineering](https://github.com/engaiabdallh/Adventure-Works-Azure-Data-Engineering-Project)
-**Azure Data Factory · Databricks · Synapse · Power BI**
-An Azure Lakehouse ETL pipeline that delivers analytics-ready data and Power BI dashboards.
-
-**More:** [Plant Disease Analyzer](https://github.com/engaiabdallh/CNN-Plants-Diseases) (EfficientNet-B4, 95% accuracy on 33 classes) · [Customer Recommendation System](https://github.com/engaiabdallh/Customer-Segmentation-and-Recommendation-System) (segmentation + AutoEncoder) · [Bike Share Azure Data Warehouse](https://github.com/engaiabdallh/Azure-Data-Warehouse-for-Bike-Data-Analytics-Public)
-
-👉 [Browse all repositories](https://github.com/engaiabdallh?tab=repositories)
-
----
-
-## Experience & credentials
-
-- **Data Engineer**, DEBI (Digital Egypt Builders Initiative): ETL pipelines, schema optimization, Spark, Databricks, Hadoop, Hive.
-- **AI Model Evaluator**, Alignerr (freelance): evaluated AI-generated code fixes for real GitHub issues in open-source Python libraries.
-- **AI & LLMs Intern**, Tips Handawi: RAG pipelines and AI apps with Hugging Face, Streamlit, and ngrok.
-- **Participant**, Google for Developers, Build with AI: MASR Edition (with ITI).
-- **Certifications:** Microsoft Data Engineering (DEBI, 170 h) · AI Agent Fundamentals (Databricks) · HCIA-AI (Huawei) · AI Engineering Bootcamp (124.5 h)
-
----
-
-## GitHub
-
-<div align="center">
-
-<a href="https://github.com/engaiabdallh?tab=followers"><img src="https://img.shields.io/github/followers/engaiabdallh?style=flat-square&logo=github&label=Followers&color=1f6feb" alt="GitHub followers" /></a>
-<a href="https://github.com/engaiabdallh?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-48-1f6feb?style=flat-square&logo=github" alt="Public repositories" /></a>
-<a href="https://github.com/engaiabdallh?tab=stars"><img src="https://img.shields.io/badge/Starred-43-1f6feb?style=flat-square&logo=github" alt="Starred repositories" /></a>
+<a href="https://github.com/engaiabdallh">
+<img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="GitHub"/>
+</a>
+<a href="https://linkedin.com/in/abdullah-samir1">
+<img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=050B14" alt="LinkedIn"/>
+</a>
+<a href="https://www.kaggle.com/abdulahsamirmahmoud">
+<img src="https://img.shields.io/badge/KAGGLE-00E5FF?style=for-the-badge&logo=kaggle&logoColor=050B14" alt="Kaggle"/>
+</a>
+<a href="https://huggingface.co/abdullahzahran">
+<img src="https://img.shields.io/badge/HUGGING%20FACE-00E5FF?style=for-the-badge&logo=huggingface&logoColor=050B14" alt="Hugging Face"/>
+</a>
+<a href="mailto:abdallhsamir844@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=050B14" alt="Email"/>
+</a>
 
 </div>
 
@@ -149,11 +32,412 @@ An Azure Lakehouse ETL pipeline that delivers analytics-ready data and Power BI 
 
 <div align="center">
 
-### Let's connect
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
 
-I'm open to internships and collaborations in AI, machine learning, and data engineering.
+<br>
 
-<a href="https://linkedin.com/in/abdullah-samir1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:abdallhsamir844@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=ABOUT+THE+DEVELOPER" alt="About the developer"/>
+
+</div>
+
+Final-year **Artificial Intelligence** student at **Menoufia University** — Machine Intelligence track, graduating **June 2027**. I build end-to-end AI and data systems: **RAG applications, multi-agent workflows, fine-tuned LLMs**, and the **data pipelines** that feed them.
+
+I like turning messy data and raw ideas into systems that actually ship: clean pipelines in, reliable intelligence out.
+
+- 🏗️ **Data Engineering** — Data Engineer at **DEBI** (Digital Egypt Builders Initiative), building ETL pipelines and optimizing schemas with **PySpark** and **SQL**.
+- 🤖 **AI & LLMs** — RAG pipelines, Hugging Face Transformers, LLM fine-tuning, and LangGraph agents with **MCP**.
+- ☁️ **Cloud** — **Azure** (Data Factory, Databricks, Synapse) and **Google Cloud**.
+- 🎯 **Open to** — AI, machine learning, and data engineering internships and collaborations. Available full-time from **February 2027**.
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=TECH+STACK" alt="Tech stack"/>
+
+<br>
+
+### LANGUAGES
+
+<img src="https://img.shields.io/badge/PYTHON-050B14?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python"/>
+<img src="https://img.shields.io/badge/SQL-050B14?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="SQL"/>
+<img src="https://img.shields.io/badge/C%2B%2B-050B14?style=for-the-badge&logo=cplusplus&logoColor=00E5FF" alt="C++"/>
+<img src="https://img.shields.io/badge/C-050B14?style=for-the-badge&logo=c&logoColor=00E5FF" alt="C"/>
+<img src="https://img.shields.io/badge/JAVA-050B14?style=for-the-badge&logo=openjdk&logoColor=00E5FF" alt="Java"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-050B14?style=for-the-badge&logo=javascript&logoColor=00E5FF" alt="JavaScript"/>
+
+<br><br>
+
+### AI, MACHINE LEARNING & GENERATIVE AI
+
+<img src="https://img.shields.io/badge/PYTORCH-050B14?style=for-the-badge&logo=pytorch&logoColor=00E5FF" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TENSORFLOW-050B14?style=for-the-badge&logo=tensorflow&logoColor=00E5FF" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-050B14?style=for-the-badge&logo=scikitlearn&logoColor=00E5FF" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/HUGGING%20FACE-050B14?style=for-the-badge&logo=huggingface&logoColor=00E5FF" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/LANGCHAIN-050B14?style=for-the-badge&logo=langchain&logoColor=00E5FF" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LANGGRAPH-050B14?style=for-the-badge&logo=langgraph&logoColor=00E5FF" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/MCP-050B14?style=for-the-badge&logoColor=00E5FF" alt="MCP"/>
+<img src="https://img.shields.io/badge/RAG-050B14?style=for-the-badge&logoColor=00E5FF" alt="RAG"/>
+<img src="https://img.shields.io/badge/FAISS-050B14?style=for-the-badge&logoColor=00E5FF" alt="FAISS"/>
+<img src="https://img.shields.io/badge/OPENCV-050B14?style=for-the-badge&logo=opencv&logoColor=00E5FF" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/NLTK-050B14?style=for-the-badge&logoColor=00E5FF" alt="NLTK"/>
+<img src="https://img.shields.io/badge/SPACY-050B14?style=for-the-badge&logo=spacy&logoColor=00E5FF" alt="spaCy"/>
+
+<br><br>
+
+### DATA ENGINEERING & BIG DATA
+
+<img src="https://img.shields.io/badge/APACHE%20SPARK-050B14?style=for-the-badge&logo=apachespark&logoColor=00E5FF" alt="Apache Spark"/>
+<img src="https://img.shields.io/badge/PYSPARK-050B14?style=for-the-badge&logo=apachespark&logoColor=00E5FF" alt="PySpark"/>
+<img src="https://img.shields.io/badge/DATABRICKS-050B14?style=for-the-badge&logo=databricks&logoColor=00E5FF" alt="Databricks"/>
+<img src="https://img.shields.io/badge/KAFKA-050B14?style=for-the-badge&logo=apachekafka&logoColor=00E5FF" alt="Kafka"/>
+<img src="https://img.shields.io/badge/AIRFLOW-050B14?style=for-the-badge&logo=apacheairflow&logoColor=00E5FF" alt="Airflow"/>
+<img src="https://img.shields.io/badge/HADOOP-050B14?style=for-the-badge&logo=apachehadoop&logoColor=00E5FF" alt="Hadoop"/>
+<img src="https://img.shields.io/badge/HIVE-050B14?style=for-the-badge&logo=apachehive&logoColor=00E5FF" alt="Hive"/>
+<img src="https://img.shields.io/badge/PANDAS-050B14?style=for-the-badge&logo=pandas&logoColor=00E5FF" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NUMPY-050B14?style=for-the-badge&logo=numpy&logoColor=00E5FF" alt="NumPy"/>
+
+<br><br>
+
+### BACKEND, DATABASES & VISUALIZATION
+
+<img src="https://img.shields.io/badge/FASTAPI-050B14?style=for-the-badge&logo=fastapi&logoColor=00E5FF" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/FLASK-050B14?style=for-the-badge&logo=flask&logoColor=00E5FF" alt="Flask"/>
+<img src="https://img.shields.io/badge/STREAMLIT-050B14?style=for-the-badge&logo=streamlit&logoColor=00E5FF" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/POSTGRESQL-050B14?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MONGODB-050B14?style=for-the-badge&logo=mongodb&logoColor=00E5FF" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/POWER%20BI-050B14?style=for-the-badge&logo=powerbi&logoColor=00E5FF" alt="Power BI"/>
+<img src="https://img.shields.io/badge/MATPLOTLIB-050B14?style=for-the-badge&logo=matplotlib&logoColor=00E5FF" alt="Matplotlib"/>
+
+<br><br>
+
+### CLOUD, DEVOPS & TOOLS
+
+<img src="https://img.shields.io/badge/AZURE-050B14?style=for-the-badge&logo=microsoftazure&logoColor=00E5FF" alt="Azure"/>
+<img src="https://img.shields.io/badge/GOOGLE%20CLOUD-050B14?style=for-the-badge&logo=googlecloud&logoColor=00E5FF" alt="Google Cloud"/>
+<img src="https://img.shields.io/badge/DOCKER-050B14?style=for-the-badge&logo=docker&logoColor=00E5FF" alt="Docker"/>
+<img src="https://img.shields.io/badge/LINUX-050B14?style=for-the-badge&logo=linux&logoColor=00E5FF" alt="Linux"/>
+<img src="https://img.shields.io/badge/GIT-050B14?style=for-the-badge&logo=git&logoColor=00E5FF" alt="Git"/>
+<img src="https://img.shields.io/badge/GITHUB-050B14?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS%20CODE-050B14?style=for-the-badge&logo=visualstudiocode&logoColor=00E5FF" alt="VS Code"/>
+<img src="https://img.shields.io/badge/JUPYTER-050B14?style=for-the-badge&logo=jupyter&logoColor=00E5FF" alt="Jupyter"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=FEATURED+PROJECTS" alt="Featured projects"/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🧭 TRIPMATE AI
+
+</div>
+
+A multi-agent travel planner with a **supervisor agent**, input guardrails, and **human-in-the-loop** plan approval. FastAPI backend, web UI, and a custom weather MCP server, containerized with Docker.
+
+**Stack**
+
+`LangGraph` `MCP` `FastAPI` `Docker`
+
+<div align="center">
+
+<a href="https://github.com/engaiabdallh/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="View project"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 📄 PDF Q&A — RAG
+
+</div>
+
+An end-to-end RAG pipeline for semantic search and grounded answers over uploaded PDFs, with a Streamlit app for upload and LLM responses.
+
+**Stack**
+
+`Mistral Nemo` `Sentence Transformers` `FAISS` `Streamlit`
+
+<div align="center">
+
+<a href="https://github.com/engaiabdallh/RAG-APP">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="View project"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🔮 CHURN PREDICTION WITH LLMs
+
+</div>
+
+A fine-tuned **Gemma** model reaching **87% accuracy** (18% over baseline), served through a Dockerized FastAPI API with real-time predictions in under **500 ms**.
+
+**Stack**
+
+`Gemma` `Hugging Face` `FastAPI` `Docker` `SQL`
+
+<div align="center">
+
+<a href="https://github.com/engaiabdallh/-Churn-LLM-Full-Project">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="View project"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🛡️ FRAUD DETECTION SYSTEM
+
+</div>
+
+A PySpark ML pipeline on **1M+ transactions** with feature engineering and class-imbalance handling, reaching up to **0.95 F1** and **0.96 AUC**.
+
+**Stack**
+
+`PySpark` `Spark ML` `Feature Engineering`
+
+<div align="center">
+
+<a href="https://github.com/engaiabdallh/BigData_Proj_Fraud_detection">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="View project"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 📡 REAL-TIME IOT PIPELINE
+
+</div>
+
+A pipeline that supports both **real-time streaming** and **batch ETL**, with analytics, threshold alerts, and interactive dashboards.
+
+**Stack**
+
+`Kafka` `Spark` `SQLite` `Streamlit`
+
+<div align="center">
+
+<a href="https://github.com/engaiabdallh/Real_time_IOT_Data_Pipeline-">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="View project"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### ☁️ ADVENTURE WORKS LAKEHOUSE
+
+</div>
+
+An **Azure Lakehouse** ETL pipeline that turns raw sources into analytics-ready data and Power BI dashboards.
+
+**Stack**
+
+`Azure Data Factory` `Databricks` `Synapse` `Power BI`
+
+<div align="center">
+
+<a href="https://github.com/engaiabdallh/Adventure-Works-Azure-Data-Engineering-Project">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="View project"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<b>More:</b>
+<a href="https://github.com/engaiabdallh/CNN-Plants-Diseases">Plant Disease Analyzer</a> (EfficientNet-B4, 95% on 33 classes) ·
+<a href="https://github.com/engaiabdallh/Customer-Segmentation-and-Recommendation-System">Customer Recommendation</a> ·
+<a href="https://github.com/engaiabdallh/Azure-Data-Warehouse-for-Bike-Data-Analytics-Public">Bike Share Warehouse</a> ·
+<a href="https://github.com/engaiabdallh/Orion-AI">Orion AI</a> ·
+<a href="https://github.com/engaiabdallh/Custom-GPT">Custom GPT</a>
+
+<br><br>
+
+<a href="https://github.com/engaiabdallh?tab=repositories">
+<img src="https://img.shields.io/badge/BROWSE_ALL_REPOS-7CFFB2?style=for-the-badge&logo=github&logoColor=050B14" alt="Browse all repositories"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=CONTRIBUTION+LAB" alt="Contribution lab"/>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/git-invader-blue-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/git-invader-blue-light.svg"/>
+  <img alt="My contribution grid turned into a space invaders game" src="https://raw.githubusercontent.com/engaiabdallh/engaiabdallh/output/git-invader-blue-dark.svg" width="900"/>
+</picture>
+
+<sub>Every square is a day of commits. The ship clears them column by column — refreshed every 12 hours.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=GITHUB+ACTIVITY" alt="GitHub activity"/>
+
+<br>
+
+<table>
+<tr>
+<td>
+
+<img src="./profile/stats.svg?v=2" width="500" alt="GitHub stats card"/>
+</td>
+<td>
+
+<img src="./profile/top-langs.svg" width="400" alt="Most used languages card"/>
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=engaiabdallh&theme=dark&background=050B14&border=00E5FF&stroke=00E5FF&ring=7CFFB2&fire=00E5FF&currStreakNum=FFFFFF&currStreakLabel=7CFFB2&sideNums=FFFFFF&sideLabels=7CFFB2&dates=8B9DB3&titleColor=00E5FF&hide_border=false" width="600" alt="Contribution streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=EXPERIENCE+%26+CREDENTIALS" alt="Experience and credentials"/>
+
+</div>
+
+- **Data Engineer** — **DEBI** (Digital Egypt Builders Initiative): ETL pipelines, schema optimization, Spark, Databricks, Hadoop, and Hive.
+- **AI Model Evaluator** — **Alignerr** (freelance): evaluated AI-generated code fixes for real GitHub issues in open-source Python libraries.
+- **AI & LLMs Intern** — **Tips Handawi**: RAG pipelines and AI apps with Hugging Face, Streamlit, and ngrok.
+- **Participant** — Google for Developers, *Build with AI: MASR Edition* (with ITI).
+- **Certifications** — Microsoft Data Engineering (DEBI, 170 h) · AI Agent Fundamentals (Databricks) · HCIA-AI (Huawei) · AI Engineering Bootcamp (124.5 h).
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=CURRENTLY+EXPLORING" alt="Currently exploring"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=15&duration=2200&pause=700&color=7CFFB2&center=true&vCenter=true&width=850&height=45&lines=LLM+FINE-TUNING;MULTI-AGENT+SYSTEMS;RAG+AT+SCALE;STREAMING+DATA+PIPELINES;MLOPS+%26+DEPLOYMENT" alt="Currently exploring topics"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="900" alt="Divider"/>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=LET%27S+CONNECT" alt="Let's connect"/>
+
+<br>
+
+I'm open to internships and collaborations in **AI**, **machine learning**, and **data engineering**.
+
+<br>
+
+<a href="https://linkedin.com/in/abdullah-samir1">
+<img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=050B14" alt="LinkedIn"/>
+</a>
+<a href="mailto:abdallhsamir844@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=050B14" alt="Email"/>
+</a>
+<a href="https://www.kaggle.com/abdulahsamirmahmoud">
+<img src="https://img.shields.io/badge/KAGGLE-00E5FF?style=for-the-badge&logo=kaggle&logoColor=050B14" alt="Kaggle"/>
+</a>
+<a href="https://huggingface.co/abdullahzahran">
+<img src="https://img.shields.io/badge/HUGGING%20FACE-00E5FF?style=for-the-badge&logo=huggingface&logoColor=050B14" alt="Hugging Face"/>
+</a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=7CFFB2&center=true&vCenter=true&width=700&height=45&lines=BUILD+%E2%86%92+SHIP+%E2%86%92+SCALE" alt="Build, ship, scale"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/BUILD-050B14?style=for-the-badge&logoColor=00E5FF" alt="Build"/>
+<img src="https://img.shields.io/badge/SHIP-050B14?style=for-the-badge&logoColor=00E5FF" alt="Ship"/>
+<img src="https://img.shields.io/badge/AUTOMATE-050B14?style=for-the-badge&logoColor=00E5FF" alt="Automate"/>
+<img src="https://img.shields.io/badge/EVALUATE-050B14?style=for-the-badge&logoColor=00E5FF" alt="Evaluate"/>
+<img src="https://img.shields.io/badge/IMPROVE-050B14?style=for-the-badge&logoColor=00E5FF" alt="Improve"/>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=engaiabdallh&label=PROFILE+VIEWS&style=for-the-badge&color=00E5FF" alt="Profile views"/>
+
+<br>
+
+<i>Data in. Intelligence out.</i>
 
 </div>

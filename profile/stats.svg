@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="ABDULLAH&#x27;S GITHUB STATS">
+  <defs>
+    <pattern id="dots-stats" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#00E5FF" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <style>
+    .title { fill: #00E5FF; font: 700 16px 'Segoe UI', Arial, sans-serif; letter-spacing: 0.6px; }
+    .label { fill: #8B9DB3; font: 600 10.5px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.2px; }
+    .value { fill: #FFFFFF; font: 700 22px 'Segoe UI', Arial, sans-serif; }
+    .value-accent { fill: #7CFFB2; font: 700 22px 'Segoe UI', Arial, sans-serif; }
+    .value-small { fill: #7CFFB2; font: 700 15px 'Segoe UI', Arial, sans-serif; }
+    .lang { fill: #FFFFFF; font: 600 12.5px 'Segoe UI', Arial, sans-serif; }
+    .pct { fill: #7CFFB2; font: 600 12.5px 'Segoe UI', Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="14" fill="#050B14" fill-opacity="0.55" stroke="#00E5FF" stroke-opacity="0.35"/>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="14" fill="url(#dots-stats)"/>
+  <circle cx="27" cy="30" r="4" fill="#7CFFB2"/>
+  <text x="41" y="36" class="title">ABDULLAH&#x27;S GITHUB STATS</text>
+  <line x1="25" y1="52" x2="470" y2="52" stroke="#00E5FF" stroke-opacity="0.18"/>
+
+  <text x="25" y="78" class="label">PUBLIC REPOSITORIES</text>
+  <text x="25" y="105" class="value">45</text>
+
+  <text x="200" y="78" class="label">STARS</text>
+  <text x="200" y="105" class="value-accent">57</text>
+
+  <text x="345" y="78" class="label">FORKS</text>
+  <text x="345" y="105" class="value">0</text>
+
+  <text x="25" y="141" class="label">MOST USED LANGUAGE</text>
+  <text x="25" y="165" class="value-small">Jupyter Notebook</text>
+
+  <text x="250" y="141" class="label">LANGUAGES</text>
+  <text x="250" y="165" class="value">5</text>
+
+  <text x="355" y="141" class="label">DEVELOPER</text>
+  <text x="355" y="165" class="value-small">engaiabdallh</text>
+</svg>
