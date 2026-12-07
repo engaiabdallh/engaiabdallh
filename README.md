@@ -10,6 +10,9 @@
 
 <br><br>
 
+<a href="https://engaiabdallh.github.io/engaiabdallh/">
+<img src="https://img.shields.io/badge/PORTFOLIO-7CFFB2?style=for-the-badge&logo=googlechrome&logoColor=050B14" alt="Portfolio"/>
+</a>
 <a href="https://github.com/engaiabdallh">
 <img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=050B14" alt="GitHub"/>
 </a>

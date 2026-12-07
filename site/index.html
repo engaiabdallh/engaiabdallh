@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Samir Zahran — AI &amp; Data Engineer</title>
+  <meta name="description" content="Abdullah Samir Zahran — AI & Data Engineer in Cairo. I build LLM & RAG systems, multi-agent workflows, and the data pipelines that feed them." />
+  <meta name="author" content="Abdullah Samir Zahran" />
+  <link rel="canonical" href="https://engaiabdallh.github.io/engaiabdallh/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Abdullah Samir Zahran — AI & Data Engineer" />
+  <meta property="og:description" content="AI & Data Engineer building LLM, RAG and multi-agent systems — plus the pipelines that power them." />
+  <meta property="og:url" content="https://engaiabdallh.github.io/engaiabdallh/" />
+  <meta property="og:image" content="https://engaiabdallh.github.io/engaiabdallh/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Abdullah Samir Zahran — AI & Data Engineer" />
+  <meta name="twitter:description" content="AI & Data Engineer building LLM, RAG and multi-agent systems — plus the pipelines that power them." />
+  <meta name="twitter:image" content="https://engaiabdallh.github.io/engaiabdallh/assets/og.png" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="backdrop" aria-hidden="true">
+    <canvas id="net"></canvas>
+    <div class="backdrop-grid"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+  </div>
+  <div class="scroll-progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Abdullah Samir Zahran — home">
+        <span class="brand-mark">AZ</span>
+        <span class="brand-text">abdullah<span class="brand-dot">.</span>zahran</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" aria-pressed="false">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/></svg>
+        </button>
+        <a class="btn btn-ghost btn-sm hide-sm" href="assets/Abdullah-Samir-Zahran-CV.pdf" download>Résumé</a>
+        <a class="btn btn-sm" href="#contact">Let’s talk</a>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>
+            <span class="pulse-dot"></span> Open to AI &amp; Data Engineering roles
+          </p>
+
+          <p class="hero-hi" data-reveal data-delay="1">Hi, I’m <strong>Abdullah Samir Zahran</strong></p>
+
+          <h1 data-reveal data-delay="2">
+            Turning raw data into
+            <span class="grad-text">intelligent systems</span>.
+          </h1>
+
+          <p class="type-line" data-reveal data-delay="3" aria-label="AI Engineer, Data Engineer, LLM and RAG builder, MLOps practitioner">
+            <span class="prompt">$</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="lead" data-reveal data-delay="4">
+            I design, fine-tune and deploy end-to-end AI systems — RAG, LLM fine-tuning,
+            multi-agent workflows — and build the data pipelines that feed them.
+          </p>
+
+          <div class="hero-actions" data-reveal data-delay="5">
+            <a class="btn" href="#projects">
+              See my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="assets/Abdullah-Samir-Zahran-CV.pdf" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              Download CV
+            </a>
+          </div>
+
+          <dl class="hero-stats" data-reveal data-delay="6">
+            <div><dt>10+</dt><dd>shipped projects</dd></div>
+            <div><dt>16</dt><dd>certifications</dd></div>
+            <div><dt>1M+</dt><dd>records processed</dd></div>
+            <div><dt>0.96</dt><dd>best model AUC</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-side" data-reveal data-delay="3">
+          <div class="portrait-card" id="portraitCard">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-ring">
+              <img src="assets/avatar.png" width="460" height="460" alt="Portrait of Abdullah Samir Zahran" />
+            </div>
+            <div class="portrait-body">
+              <span class="status"><i></i> Available for opportunities</span>
+              <h2>Abdullah Samir Zahran</h2>
+              <p class="portrait-role">AI &amp; Data Engineer · Cairo, EG</p>
+              <div class="socials">
+                <a href="https://github.com/engaiabdallh" target="_blank" rel="noopener" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56 0-.28-.01-1.19-.02-2.16-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.74 18.27.5 12 .5Z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/abdullah-samir1/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+                </a>
+                <a href="https://www.kaggle.com/abdullahsamirmahmoud" target="_blank" rel="noopener" aria-label="Kaggle">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.8 24h-4.9l-6.2-7.7-1.4 1.3V24H2V0h4.3v14.2L12.8 8h5.1l-6.2 6.4L18.8 24Z"/></svg>
+                </a>
+                <a href="https://huggingface.co/abdullahzahran" target="_blank" rel="noopener" aria-label="Hugging Face">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="15" cy="10" r="1.2" fill="currentColor"/><path d="M8 14.2c1.1 1.3 2.4 2 4 2s2.9-.7 4-2"/><path d="M4.3 12.6c-.6 2.4.2 5 2.3 6.9 1.6 1.4 3.5 2.1 5.4 2.1s3.8-.7 5.4-2.1c2.1-1.9 2.9-4.5 2.3-6.9"/></svg>
+                </a>
+                <a href="mailto:abdallhsamir844@gmail.com" aria-label="Email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <span class="float-chip chip-a" data-parallax="0.04">PyTorch</span>
+          <span class="float-chip chip-b" data-parallax="0.07">LangGraph</span>
+          <span class="float-chip chip-c" data-parallax="0.05">PySpark</span>
+          <span class="float-chip chip-d" data-parallax="0.09">FastAPI</span>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M6 13l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="kicker">01 — About</span>
+          <h2>Engineer first,<br />researcher by habit.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-reveal>
+              I’m a final-year <strong>Artificial Intelligence</strong> student at
+              <strong>Menoufia University</strong> (Machine Intelligence major, Very Good),
+              working at the intersection of applied AI and data engineering.
+            </p>
+            <p data-reveal>
+              On the AI side I build <strong>RAG systems</strong> with vector search,
+              fine-tune LLMs with <strong>LoRA / PEFT</strong>, and ship multi-agent
+              workflows with <strong>LangGraph</strong> and <strong>MCP</strong>. On the data
+              side I build ETL/ELT pipelines and real-time streaming architectures with
+              <strong>PySpark</strong>, <strong>Kafka</strong>, <strong>Airflow</strong>,
+              <strong>Databricks</strong> and <strong>Azure</strong>.
+            </p>
+            <p data-reveal>
+              I care about systems that are measurable: <strong>0.96 AUC</strong> fraud
+              detection on 1M+ transactions, <strong>95%</strong> plant-disease accuracy
+              across 33 classes, and sub-<strong>500 ms</strong> inference for churn
+              prediction.
+            </p>
+            <p data-reveal>
+              Most recently a <strong>Data Engineer at DEBI</strong> and an
+              <strong>AI &amp; LLMs intern at Tips Handawi</strong> — now looking for the
+              next team to build with.
+            </p>
+          </div>
+
+          <aside class="fact-card" data-reveal data-delay="2">
+            <div class="fact-row">
+              <span>Based in</span>
+              <strong>Cairo, Egypt</strong>
+            </div>
+            <div class="fact-row">
+              <span>Education</span>
+              <strong>B.Sc. AI · Menoufia University</strong>
+            </div>
+            <div class="fact-row">
+              <span>Graduating</span>
+              <strong>June 2027</strong>
+            </div>
+            <div class="fact-row">
+              <span>Focus</span>
+              <strong>LLMs · RAG · Data pipelines</strong>
+            </div>
+            <div class="fact-row">
+              <span>Languages</span>
+              <strong>Arabic (native) · English (advanced)</strong>
+            </div>
+            <div class="fact-cta">
+              <span class="pulse-dot"></span>
+              Open to internships &amp; full-time roles
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="kicker">02 — Toolkit</span>
+          <h2>The stack I build with.</h2>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card" data-reveal>
+            <header>
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+              </span>
+              <h3>Languages</h3>
+            </header>
+            <ul class="chips">
+              <li>Python</li><li>SQL</li><li>C++</li><li>Java</li><li>JavaScript</li><li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal data-delay="1">
+            <header>
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v1.2A3 3 0 0 0 6.5 10a3 3 0 0 0 0 4A3 3 0 0 0 9 17.8V19a3 3 0 0 0 6 0v-1.2A3 3 0 0 0 17.5 14a3 3 0 0 0 0-4A3 3 0 0 0 15 7.2V6a3 3 0 0 0-3-3Z"/></svg>
+              </span>
+              <h3>AI &amp; Deep Learning</h3>
+            </header>
+            <ul class="chips">
+              <li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>OpenCV</li><li>CNN</li><li>YOLO</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal data-delay="2">
+            <header>
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.2 7.5l2.6 1.5M17.2 15l2.6 1.5M4.2 16.5l2.6-1.5M17.2 9l2.6-1.5"/><circle cx="12" cy="12" r="3.2"/></svg>
+              </span>
+              <h3>Generative AI &amp; LLMs</h3>
+            </header>
+            <ul class="chips">
+              <li>Hugging Face</li><li>Transformers</li><li>LangChain</li><li>LangGraph</li><li>MCP</li><li>RAG</li><li>LoRA / PEFT</li><li>FAISS</li><li>Vector DBs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal data-delay="3">
+            <header>
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6"/><path d="M4.5 11.5v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6"/></svg>
+              </span>
+              <h3>Data Engineering</h3>
+            </header>
+            <ul class="chips">
+              <li>Apache Spark</li><li>PySpark</li><li>Spark Streaming</li><li>Kafka</li><li>Airflow</li><li>Databricks</li><li>Hadoop</li><li>Hive</li><li>Pandas</li><li>NumPy</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal data-delay="4">
+            <header>
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg>
+              </span>
+              <h3>Backend &amp; APIs</h3>
+            </header>
+            <ul class="chips">
+              <li>FastAPI</li><li>Flask</li><li>Streamlit</li><li>REST APIs</li><li>Pydantic</li><li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal data-delay="5">
+            <header>
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.7-8.95A5.5 5.5 0 0 1 17.2 8.4 4.2 4.2 0 0 1 17 18H7Z"/></svg>
+              </span>
+              <h3>Cloud, DevOps &amp; BI</h3>
+            </header>
+            <ul class="chips">
+              <li>Azure</li><li>Data Factory</li><li>Synapse</li><li>GCP</li><li>Linux</li><li>Git</li><li>GitHub Actions</li><li>PostgreSQL</li><li>MongoDB</li><li>Power BI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="kicker">03 — Experience</span>
+          <h2>Where I’ve shipped.</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-dot"></span>
+            <div class="timeline-meta">
+              <span class="period">Jul 2026 — Aug 2026</span>
+              <span class="badge">Program</span>
+            </div>
+            <h3>Participant — Build with AI: MASR Edition</h3>
+            <p class="org">Google for Developers · with ITI · Cairo</p>
+            <ul>
+              <li>Completed a hands-on program covering AI, machine learning, Google Cloud (GCP) and real-world applications.</li>
+            </ul>
+            <div class="tags"><span>AI</span><span>GCP</span><span>Applied ML</span></div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-dot"></span>
+            <div class="timeline-meta">
+              <span class="period">Mar 2026 — May 2026</span>
+              <span class="badge">Freelance</span>
+            </div>
+            <h3>AI Model Evaluator</h3>
+            <p class="org">Alignerr · Remote</p>
+            <ul>
+              <li>Compared AI-generated code fixes for real GitHub issues in open-source Python libraries.</li>
+              <li>Judged each fix on correctness, maintainability, root-cause analysis and engineering best practices.</li>
+              <li>Wrote structured feedback against a standard taxonomy to improve LLM performance on agentic coding tasks.</li>
+            </ul>
+            <div class="tags"><span>LLM Evaluation</span><span>Code Review</span><span>Python</span></div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-dot"></span>
+            <div class="timeline-meta">
+              <span class="period">Jun 2025 — Dec 2025</span>
+              <span class="badge">Full-time</span>
+            </div>
+            <h3>Data Engineer</h3>
+            <p class="org">DEBI — Digital Egypt Builders Initiative</p>
+            <ul>
+              <li>Built ETL pipelines and optimized database schemas with PySpark and SQL.</li>
+              <li>Worked with Spark, Databricks, Hadoop and Hive on big data workloads.</li>
+              <li>Improved query performance and storage efficiency through schema optimization.</li>
+            </ul>
+            <div class="tags"><span>PySpark</span><span>Databricks</span><span>Hive</span><span>SQL</span></div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-dot"></span>
+            <div class="timeline-meta">
+              <span class="period">Aug 2025 — Sep 2025</span>
+              <span class="badge">Internship</span>
+            </div>
+            <h3>AI &amp; LLMs Intern</h3>
+            <p class="org">Tips Handawi</p>
+            <ul>
+              <li>Built RAG pipelines with Hugging Face Transformers and pretrained models.</li>
+              <li>Built and deployed AI applications with Streamlit and ngrok.</li>
+            </ul>
+            <div class="tags"><span>RAG</span><span>Transformers</span><span>Streamlit</span></div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <span class="timeline-dot"></span>
+            <div class="timeline-meta">
+              <span class="period">Teaching</span>
+              <span class="badge">Part-time</span>
+            </div>
+            <h3>Coding Instructor</h3>
+            <p class="org">Programming fundamentals &amp; mentoring</p>
+            <ul>
+              <li>Taught programming fundamentals and simplified complex technical concepts for learners.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="kicker">04 — Selected work</span>
+          <h2>Things I’ve built.</h2>
+        </div>
+
+        <div class="filters" data-reveal role="tablist" aria-label="Project filters">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All <span>10</span></button>
+          <button class="filter" data-filter="ai" role="tab" aria-selected="false">AI &amp; LLMs <span>5</span></button>
+          <button class="filter" data-filter="data" role="tab" aria-selected="false">Data Engineering <span>3</span></button>
+          <button class="filter" data-filter="cloud" role="tab" aria-selected="false">Cloud &amp; BI <span>2</span></button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project" data-cat="ai" data-reveal>
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>TripMate AI — Travel Planner</h3>
+            <p>Multi-agent travel planner with a supervisor agent, input guardrails and human-in-the-loop plan approval. FastAPI backend, web UI and a custom weather MCP server, containerized with Docker.</p>
+            <ul class="chips sm">
+              <li>LangGraph</li><li>MCP</li><li>FastAPI</li><li>Docker</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="ai" data-reveal data-delay="1">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Customer Recommendation System</h3>
+            <p>Recommender built on customer segmentation and AutoEncoder-based recommendations, deployed as a Streamlit dashboard for personalized offers and analytics.</p>
+            <ul class="chips sm">
+              <li>AutoEncoder</li><li>scikit-learn</li><li>Streamlit</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/Customer-Segmentation-and-Recommendation-System" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="data" data-reveal data-delay="2">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Fraud Detection System</h3>
+            <p>PySpark pipeline over 1M+ transactions with feature engineering and class-imbalance handling. Models reached <strong>0.95 F1</strong> and <strong>0.96 AUC</strong>.</p>
+            <ul class="chips sm">
+              <li>PySpark</li><li>Spark ML</li><li>Imbalanced data</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/BigData_Proj_Fraud_detection" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="ai" data-reveal>
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>AI-Powered PDF Q&amp;A</h3>
+            <p>End-to-end RAG system with Mistral Nemo, Sentence Transformers and FAISS for semantic search and grounded answers over uploaded PDFs.</p>
+            <ul class="chips sm">
+              <li>RAG</li><li>FAISS</li><li>Mistral</li><li>Streamlit</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/RAG-APP" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="cloud" data-reveal data-delay="1">
+            <div class="project-top">
+              <span class="project-num">05</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Adventure Works Lakehouse</h3>
+            <p>Azure Lakehouse ETL pipeline with Data Factory, Databricks and Synapse, delivering analytics-ready data and Power BI dashboards.</p>
+            <ul class="chips sm">
+              <li>Data Factory</li><li>Databricks</li><li>Synapse</li><li>Power BI</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/Adventure-Works-Azure-Data-Engineering-Project" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="data" data-reveal data-delay="2">
+            <div class="project-top">
+              <span class="project-num">06</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Real-time IoT Pipeline</h3>
+            <p>Streaming and batch pipeline with Kafka and Spark, delivering analytics, threshold alerts and interactive dashboards.</p>
+            <ul class="chips sm">
+              <li>Kafka</li><li>Spark</li><li>SQLite</li><li>Streamlit</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/Real_time_IOT_Data_Pipeline-" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="ai" data-reveal>
+            <div class="project-top">
+              <span class="project-num">07</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Plant Disease Analyzer</h3>
+            <p>EfficientNet-B4 trained to <strong>95% accuracy</strong> across 33 classes from 40k+ imbalanced images, served through a Flask app with confidence scoring.</p>
+            <ul class="chips sm">
+              <li>PyTorch</li><li>EfficientNet</li><li>Flask</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/CNN-Plants-Diseases" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="data" data-reveal data-delay="1">
+            <div class="project-top">
+              <span class="project-num">08</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Sales Data Mart</h3>
+            <p>Star-schema sales data mart with optimized SSIS ETL using full and incremental loads, improving data accuracy and reporting time.</p>
+            <ul class="chips sm">
+              <li>SSIS</li><li>Star schema</li><li>SQL Server</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/Sales-Data-Mart" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="cloud" data-reveal data-delay="2">
+            <div class="project-top">
+              <span class="project-num">09</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Bike Share Analytics Warehouse</h3>
+            <p>End-to-end pipeline ingesting PostgreSQL data into a Data Lake and Synapse, with a star schema for BI reporting.</p>
+            <ul class="chips sm">
+              <li>Azure</li><li>PostgreSQL</li><li>Synapse</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/Azure-Data-Warehouse-for-Bike-Data-Analytics-Public" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+
+          <article class="project" data-cat="ai" data-reveal>
+            <div class="project-top">
+              <span class="project-num">10</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Churn Prediction with LLMs</h3>
+            <p>Fine-tuned Gemma to <strong>87% accuracy</strong> (18% over baseline), served through a Dockerized FastAPI service with sub-500 ms predictions.</p>
+            <ul class="chips sm">
+              <li>Gemma</li><li>FastAPI</li><li>Docker</li><li>SQL</li>
+            </ul>
+            <a class="project-link" href="https://github.com/engaiabdallh/-Churn-LLM-Full-Project" target="_blank" rel="noopener">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <p class="grid-empty" id="gridEmpty" hidden>Nothing in this category yet.</p>
+
+        <div class="center" data-reveal>
+          <a class="btn btn-ghost" href="https://github.com/engaiabdallh?tab=repositories" target="_blank" rel="noopener">
+            Browse all repositories
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="kicker">05 — Credentials</span>
+          <h2>Education &amp; certifications.</h2>
+        </div>
+
+        <article class="edu-card" data-reveal>
+          <div class="edu-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 9 4.5-9 4.5-9-4.5L12 4Z"/><path d="M6.5 11v4.2c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8V11"/><path d="M21 8.5V14"/></svg>
+          </div>
+          <div class="edu-body">
+            <span class="period">Jun 2023 — Jun 2027</span>
+            <h3>Faculty of Artificial Intelligence — Menoufia University</h3>
+            <p>B.Sc. in Artificial Intelligence · Major: <strong>Machine Intelligence</strong> · Grade: <strong>Very Good</strong></p>
+            <p class="muted">Coursework across machine learning, deep learning, NLP, computer vision, and distributed data systems.</p>
+          </div>
+          <div class="edu-side">
+            <span class="badge">Expected 2027</span>
+          </div>
+        </article>
+
+        <div class="cert-head" data-reveal>
+          <h3>16 credentials · 11 issuers</h3>
+          <a class="link-underline" href="https://www.credential.net/profile/abdullahsamir/wallet" target="_blank" rel="noopener">
+            Verify the full wallet
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <div class="cert-grid">
+          <a class="cert" href="https://www.credential.net/84166657-729f-45ac-b58e-ed553a9830f0" target="_blank" rel="noopener" data-reveal>
+            <span class="cert-issuer">Databricks</span>
+            <strong>AI Agent Fundamentals</strong>
+            <span class="cert-meta">May 2026 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/9c69f69e-e099-4c37-a763-d8a483f4adfc" target="_blank" rel="noopener" data-reveal data-delay="1">
+            <span class="cert-issuer">Databricks</span>
+            <strong>Databricks Fundamentals</strong>
+            <span class="cert-meta">Apr 2026 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/b79a7326-de00-4f7b-95b5-f79afde9f311" target="_blank" rel="noopener" data-reveal data-delay="2">
+            <span class="cert-issuer">DEBI</span>
+            <strong>Microsoft Data Engineer Associate</strong>
+            <span class="cert-meta">170 h · Jun 2026 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/6dbee9eb-8dce-4999-b5d2-0911ed181011" target="_blank" rel="noopener" data-reveal>
+            <span class="cert-issuer">Huawei</span>
+            <strong>HCIA-AI Learning Course</strong>
+            <span class="cert-meta">Oct 2025 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/ca6205d7-fe88-4bd8-9b9a-382afe94b160" target="_blank" rel="noopener" data-reveal data-delay="1">
+            <span class="cert-issuer">Udemy</span>
+            <strong>AI Engineering Bootcamp</strong>
+            <span class="cert-meta">124.5 h · Sep 2025 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/d595a142-01b4-4431-b6bd-ca8ec412327c" target="_blank" rel="noopener" data-reveal data-delay="2">
+            <span class="cert-issuer">Coursera</span>
+            <strong>Advanced Learning Algorithms</strong>
+            <span class="cert-meta">34 h · Apr 2025 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/0bd42e50-295b-4931-9ac3-af22288172d0" target="_blank" rel="noopener" data-reveal>
+            <span class="cert-issuer">Coursera</span>
+            <strong>Supervised ML: Regression &amp; Classification</strong>
+            <span class="cert-meta">33 h · Feb 2025 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/1d6531eb-8d6e-4612-a6ed-6faebe2c9431" target="_blank" rel="noopener" data-reveal data-delay="1">
+            <span class="cert-issuer">Creativa</span>
+            <strong>AI &amp; Machine Learning Program</strong>
+            <span class="cert-meta">35 h · Mar 2024 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/49571c61-3adb-4596-86f6-9a7489e8b95e" target="_blank" rel="noopener" data-reveal data-delay="2">
+            <span class="cert-issuer">Elevvo Pathways</span>
+            <strong>NLP Internship</strong>
+            <span class="cert-meta">Sep 2025 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/a47fe2a6-8ce7-454c-a606-2af96f8edaa5" target="_blank" rel="noopener" data-reveal>
+            <span class="cert-issuer">Tips Hindawi</span>
+            <strong>Generative AI Internship</strong>
+            <span class="cert-meta">Aug 2025 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/9812bdbc-023e-46ad-a325-28fa6594a753" target="_blank" rel="noopener" data-reveal data-delay="1">
+            <span class="cert-issuer">Creativa</span>
+            <strong>Freelancing for AI &amp; ML</strong>
+            <span class="cert-meta">35 h · Feb 2024 · Verify ↗</span>
+          </a>
+          <a class="cert" href="https://www.credential.net/33e31d9e-68a1-4589-b6fd-2956633d36ea" target="_blank" rel="noopener" data-reveal data-delay="2">
+            <span class="cert-issuer">DEPI</span>
+            <strong>Business English Track</strong>
+            <span class="cert-meta">Jan 2026 · Verify ↗</span>
+          </a>
+        </div>
+        <p class="cert-note" data-reveal>+ 4 mentorship credentials from ADPList (500 min, 100 min, and 10 AI &amp; data engineering sessions).</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card" data-reveal>
+          <span class="kicker">06 — Contact</span>
+          <h2>Have a hard problem?<br /><span class="grad-text">Let’s build it.</span></h2>
+          <p class="lead">
+            I’m open to AI, machine learning and data engineering internships and full-time roles.
+            The fastest way to reach me is email — I usually reply within a day.
+          </p>
+          <div class="contact-actions">
+            <a class="btn" href="mailto:abdallhsamir844@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+              abdallhsamir844@gmail.com
+            </a>
+            <button class="btn btn-ghost" id="copyEmail" type="button" data-email="abdallhsamir844@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copy email
+            </button>
+          </div>
+          <div class="contact-links">
+            <a href="https://github.com/engaiabdallh" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/abdullah-samir1/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://www.kaggle.com/abdullahsamirmahmoud" target="_blank" rel="noopener">Kaggle ↗</a>
+            <a href="https://huggingface.co/abdullahzahran" target="_blank" rel="noopener">Hugging Face ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Abdullah Samir Zahran. Designed &amp; built from scratch.</p>
+      <p class="footer-meta">
+        <span class="status-dot"></span> Cairo, Egypt · <a href="#top">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
